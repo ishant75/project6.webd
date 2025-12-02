@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MakemyTrip Travel Agency</title>
+  <style>
+    :root{
+      --primary:#0a7b1d;
+      --accent:#f2a541;
+      --muted:#666;
+      --card:#fff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body{margin:0;background:#f5f7fb;color:#222}
+    header{background:var(--primary);color:#fff;padding:18px 20px}
+    .container{max-width:1000px;margin:0 auto;padding:18px}
+    nav{display:flex;justify-content:space-between;align-items:center}
+    nav .brand{font-weight:700;font-size:20px}
+    nav ul{list-style:none;padding:0;margin:0;display:flex;gap:14px}
+    nav a{color:#fff;text-decoration:none;font-weight:600}
+
+    /* Hero */
+    .hero{display:flex;gap:20px;align-items:center;padding:28px 0}
+    .hero .left{flex:1}
+    .hero h1{margin:0 0 10px 0;font-size:28px}
+    .hero p{margin:0;color:var(--muted)}
+    .cta{display:inline-block;margin-top:12px;background:var(--accent);color:#fff;padding:10px 14px;border-radius:6px;text-decoration:none;font-weight:700}
+
+    /* Sections */
+    section{margin:24px 0}
+    .grid{display:flex;gap:16px;flex-wrap:wrap}
+    .card{background:var(--card);padding:12px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.08);flex:1 1 220px}
+    .card h3{margin:6px 0}
+    .price{font-weight:700;color:var(--primary)}
+
+    /* Booking form */
+    form{display:grid;gap:8px}
+    input, select, textarea, button{padding:8px;border:1px solid #ddd;border-radius:6px}
+    button{background:var(--primary);color:#fff;border:none;cursor:pointer}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+    .gallery img{width:100%;height:100px;object-fit:cover;border-radius:6px}
+
+    footer{padding:18px 0;background:#eef3f3;color:#333;text-align:center;border-top:1px solid #e1e6e6}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">MakeYourTrip</div>
+        <ul>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#booking">Book</a></li>
+          <li><a href="#tips">Travel Tips</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="left">
+        <h1>Explore the world with MakeYourTrip</h1>
+        <p>Simple, budget-friendly tour packages for students, families and solo travellers. Choose a package, check availability and contact us to book.</p>
+        <a class="cta" href="#booking">Start Booking</a>
+      </div>
+      <div class="right">
+
+        <img src="https://media.istockphoto.com/id/904172104/photo/weve-made-it-all-this-way-i-am-proud.jpg?s=612x612&w=0&k=20&c=MewnsAhbeGRcMBN9_ZKhThmqPK6c8nCT8XYk5ZM_hdg=" alt="Travel picture" style="border-radius:8px;">
+      </div>
+    </section>
+
+    <section id="packages">
+      <h2>Tour Packages</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Beach Getaway</h3>
+          <p class="price">₹7,999 / person</p>
+          <p>3 nights stay, sightseeing, and meals included. Perfect for relaxing by the sea.</p>
+        </div>
+        <div class="card">
+          <h3>Mountain Escape</h3>
+          <p class="price">₹9,499 / person</p>
+          <p>4 days trekking and homestay experience in the hills with a local guide.</p>
+        </div>
+        <div class="card">
+          <h3>City Explorer</h3>
+          <p class="price">₹5,499 / person</p>
+          <p>A fun city tour with museums, food trails and public transport passes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking">
+      <h2>Booking</h2>
+      <p>Fill the form below to request a booking.</p>
+      <div class="card">
+        <form>
+          <label>Full Name</label>
+          <input type="text" placeholder="Your name" required>
+
+          <label>Email</label>
+          <input type="email" placeholder="you@example.com" required>
+
+          <label>Package</label>
+          <select>
+            <option>Beach Getaway</option>
+            <option>Mountain Escape</option>
+            <option>City Explorer</option>
+          </select>
+
+          <label>Travel Date</label>
+          <input type="date">
+
+          <label>Comments</label>
+          <textarea rows="3" placeholder="Any requests"></textarea>
+
+          <button type="button">Request Booking</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="tips">
+      <h2>Travel Tips</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Packing</h3>
+          <p>Pack light, carry essential medicines, and keep copies of important documents.</p>
+        </div>
+        <div class="card">
+          <h3>Money</h3>
+          <p>Carry some cash, inform your bank about travel and use trusted ATMs or payment apps.</p>
+        </div>
+        <div class="card">
+          <h3>Safety</h3>
+          <p>Share your itinerary with someone, keep emergency numbers and stay aware of local rules.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <p>Some destinations to inspire you.</p>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmVhY2h8ZW58MHx8MHx8fDA%3D" alt="Beach">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW9h4fU35Nb2lGTCcT-GS1pVkWd5gqV0yegw&s" alt="Mountains">
+        <img src="https://images.pexels.com/photos/1563256/pexels-photo-1563256.jpeg?cs=srgb&dl=pexels-rickyrecap-1563256.jpg&fm=jpg" alt="City">
+        <img src="https://t4.ftcdn.net/jpg/02/78/52/07/360_F_278520748_G9sRQdSValj67Hihmt4r3ji6SLRT3ViA.jpg" alt="Desert">
+        <img src="https://t4.ftcdn.net/jpg/02/55/17/43/360_F_255174366_ojDuATz84e5h7lIlxh2moUJa9Kpd5wKk.jpg" alt="Forest">
+        <img src="https://m.media-amazon.com/images/I/61gYuc2YpiL._AC_UF894,1000_QL80_.jpg" alt="Island">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>MakeYourTrip &nbsp;|&nbsp; Phone No.9068XXXXXX &nbsp;|&nbsp; Contact: info@MakeYourTrip.example</p>
+    </div>
+  </footer>
+</body>
+</html>
